@@ -1,0 +1,8 @@
+#!/bin/nexus
+inject console;
+
+persona program {
+	routine main(string[] args) {
+		c.print("hello world")
+	}
+}
